@@ -1,0 +1,8 @@
+{
+    "name": "delight-bakers/app",
+    "description": "Delight Bakers",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    }
+}
